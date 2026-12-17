@@ -5,6 +5,8 @@ A simple NFC card made in kicad 10.0
 
 I will be adding some features to it such as, led reacting to different links. Also i want to make it that it will open different links on a phone according to taps per second or something. Also the BOM is not accurate for all countries.
 
+Anyone can modify and customize the base thingy i made to whatever they desire. Download the files or clone the repository and open the .pro file in kicad 10.0 and then you can access the schematic and pcb editor to edit it.
+
 # Bill of Materials (BOM)
 
 **Project:** NFC Board (KiCad Footprint Assignments)\
