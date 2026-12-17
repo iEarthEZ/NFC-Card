@@ -1,0 +1,6 @@
+Designator,Value,Footprint,Quantity,LCSC_JLCPCB_Part,MPN_Spec,Bangladesh_Sourcing
+AE1,NFC_Antenna_25x48mm,NFC:NFC_Antenna_25x48mm,1,N/A (PCB Copper),13.56 MHz PCB coil antenna (25x48mm) or external NFC antenna/tag,Etched on PCB copper layer during fabrication; alternatives via Daraz BD or local NFC suppliers
+C1,220n,Capacitor_SMD:C_0603_1608Metric,1,C83626 / C344195,"220 nF (0.22 uF), 50V, X7R, 0603 MLCC",Daraz BD 0603 ceramic capacitor packs/kits (or 0805 via BDTronics if footprint changed)
+D1,LED,LED_SMD:LED_0805_2012Metric,1,C84260 (Green) / C7496833 (Blue),0805 (2.0x1.25mm) SMD LED (e.g. NCD0805G1),Daraz BD 0805 SMD LED packs
+R1,47,Resistor_SMD:R_0603_1608Metric,1,C4296505,"47 ohm (47R), 5%, 0603 SMD chip resistor (e.g. CRGCQ0603J47R)",Daraz BD 0603 resistor assortment/books (or 0805 via BDTronics if footprint changed)
+U1,NT3H2111W0FHKH,NFC:NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,1,C710403,"NXP NT3H2111W0FHKH NTAG I2C plus 1K, XQFN-8 (1.6x1.6mm, 0.5mm pitch)",JLCPCB / LCSC or international distributors (DigiKey/Mouser) shipping to Bangladesh
