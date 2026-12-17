@@ -7,6 +7,14 @@ I will be adding some features to it such as, led reacting to different links. A
 
 Anyone can modify and customize the base thingy i made to whatever they desire. Download the files or clone the repository and open the .pro file in kicad 10.0 and then you can access the schematic and pcb editor to edit it.
 
+Screenshots of the schematic and pcb is shown below:
+<img width="657" height="495" alt="{C847AE60-2F79-44C9-B5F4-4EBBDD12D9A6}" src="https://github.com/user-attachments/assets/19c4731c-8edf-4a8c-9d3b-c372d15e16c4" />
+
+<img width="718" height="391" alt="{64186643-77F3-4E1D-A2A5-A389C0A6D6FA}" src="https://github.com/user-attachments/assets/589117d8-fb0d-439a-9af2-f025a91583df" />
+
+<img width="664" height="347" alt="{ECE07834-7B8F-4D3F-9E59-715C8821668C}" src="https://github.com/user-attachments/assets/70161ee6-804a-48aa-b850-1cb5242cf4c2" />
+
+
 # Bill of Materials (BOM)
 
 **Project:** NFC Board (KiCad Footprint Assignments)\
