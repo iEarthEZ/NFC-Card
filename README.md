@@ -4,10 +4,15 @@ my nfc business card
 a simple nfc customizable business card made in kicad.
 
 
-BOM:
-|Designator|Footprint                           |Quantity|Value         |LCSC Part #|
-|----------|------------------------------------|--------|--------------|-----------|
-|C1        |0603                                |1       |220n          |           |
-|D1        |0805                                |1       |LED           |           |
-|R1        |0603                                |1       |47            |           |
-|U1        |NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm|1       |NT3H2111W0FHKH|C710403    |
+# Bill of Materials (BOM)
+
+**Project:** NFC Board (KiCad Footprint Assignments)\
+**Target Region:** Bangladesh (with LCSC / JLCPCB part references)
+
+| Item | Designator | Qty | Value / Part | Footprint | LCSC / JLCPCB Part # | Notes & Bangladesh Sourcing |
+| :--- | :--- | :---: | :--- | :--- | :--- | :--- |
+| 1 | `AE1` | 1 | `NFC_Antenna_25x48mm` | `NFC:NFC_Antenna_25x48mm` | *PCB Copper* | Etched on PCB copper layer (13.56 MHz NFC coil antenna, $25 \times 48\text{ mm}$). Alternatively, use a standalone 13.56 MHz NFC antenna/tag from local suppliers or Daraz BD. |
+| 2 | `C1` | 1 | `220n` | `Capacitor_SMD:C_0603_1608Metric` | `C83626` / `C344195` | $220\text{ nF}$ ($0.22\ \mu\text{F}$), $50\text{V}$, X7R, 0603 MLCC. Available via LCSC/JLCPCB or 0603 SMD capacitor packs in Bangladesh (consider 0805 if hand-soldering). |
+| 3 | `D1` | 1 | `LED` | `LED_SMD:LED_0805_2012Metric` | `C84260` (Green) | 0805 SMD LED (e.g., NationStar `NCD0805G1` green). Check forward voltage ($V_f$) and available local stock in BD. |
+| 4 | `R1` | 1 | `47` | `Resistor_SMD:R_0603_1608Metric` | `C4296505` | $47\ \Omega$ ($47\text{R}$), 5%, 0603 SMD resistor. Verify power/current rating for your circuit and check 0603 resistor books/packs locally or order via LCSC/JLCPCB. |
+| 5 | `U1` | 1 | `NT3H2111W0FHKH` | `NFC:NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm` | `C710403` | NXP NTAG I²C plus 1K, XQFN-8 ($1.6 \times 1.6\text{ mm}$, $0.5\text{ mm}$ pitch). Best sourced via JLCPCB PCBA, LCSC, or international distributors shipping to Bangladesh; hot air/reflow recommended for soldering. |
