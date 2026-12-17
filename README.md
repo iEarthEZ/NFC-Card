@@ -1,8 +1,9 @@
 # NFC-Card
-my nfc business card
+My NFC business card.
 
-a simple nfc customizable business card made in kicad.
+A simple NFC card made in kicad 10.0
 
+I will be adding some features to it such as, led reacting to different links. Also i want to make it that it will open different links on a phone according to taps per second or something. Also the BOM is not accurate for all countries.
 
 # Bill of Materials (BOM)
 
